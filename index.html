@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moh | Portfolio</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- ===== Header / Navbar ===== -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">MOH</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="menu-toggle" id="mobile-menu">☰</div>
+    </nav>
+  </header>
+
+  <!-- ===== Hero / Home ===== -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <img src="images/image.jpg" alt="Moh profile" class="profile-img" />
+      <h1>Hi, I'm Moh 👋</h1>
+      <p>Software Engineer | Building Cool Stuff</p>
+      <a href="#projects" class="btn">See My Work</a>
+    </div>
+  </section>
+
+  <!-- ===== About ===== -->
+  <section id="about" class="about">
+    <h1>About Me</h1>
+    <p>
+      Hi, I’m Moh! 👋 I’m a software engineer passionate about building clean, 
+      user-friendly applications. I enjoy working with modern web technologies 
+      and learning something new every day.
+    </p>
+
+    <h2>Skills</h2>
+    <ul class="skills">
+      <li>HTML5, CSS3, JavaScript</li>
+      <li>Vue.js, Laravel</li>
+      <li>APIs & Databases</li>
+      <li>Responsive Design</li>
+    </ul>
+  </section>
+
+  <!-- ===== Projects ===== -->
+  <section id="projects" class="projects">
+    <h1>My Projects</h1>
+    <div class="project-grid">
+      <div class="project-card">
+        <img src="images/project1.png" alt="Project 1" />
+        <h3>Project One</h3>
+        <p>A simple description of project one.</p>
+        <a href="#">View More</a>
+      </div>
+      <div class="project-card">
+        <img src="images/project2.png" alt="Project 2" />
+        <h3>Project Two</h3>
+        <p>A simple description of project two.</p>
+        <a href="#">View More</a>
+      </div>
+      <div class="project-card">
+        <img src="images/project3.png" alt="Project 3" />
+        <h3>Project Three</h3>
+        <p>A simple description of project three.</p>
+        <a href="#">View More</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Contact ===== -->
+  <section id="contact" class="contact">
+    <h1>Get in Touch</h1>
+    <form class="contact-form" onsubmit="return validateForm()">
+      <input type="text" id="name" placeholder="Your Name" required />
+      <input type="email" id="email" placeholder="Your Email" required />
+      <textarea id="message" placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+
+    <div class="social-links">
+      <a href="#">GitHub</a> | 
+      <a href="#">LinkedIn</a> | 
+      <a href="#">Twitter</a>
+    </div>
+  </section>
+
+  <!-- ===== Footer ===== -->
+  <footer>
+    <p>© 2025 Moh | All Rights Reserved</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
